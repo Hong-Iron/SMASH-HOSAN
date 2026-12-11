@@ -1,0 +1,34 @@
+{
+ "region": "경북 경산시 하양읍",
+ "nameEn": "Hosan University",
+ "added": "2026-12-11",
+ "rank": 248,
+ "total": 354,
+ "nearby": [
+  {
+   "code": "KIU",
+   "campus": "경일대학교",
+   "km": 0.7
+  },
+  {
+   "code": "DCU",
+   "campus": "대구가톨릭대학교 효성캠퍼스",
+   "km": 1.3
+  },
+  {
+   "code": "DAEGU",
+   "campus": "대구대학교 경산캠퍼스",
+   "km": 4.4
+  },
+  {
+   "code": "DAEKYEUNG",
+   "campus": "대경대학교",
+   "km": 7.7
+  },
+  {
+   "code": "YU",
+   "campus": "영남대학교 경산캠퍼스",
+   "km": 9.0
+  }
+ ]
+}
